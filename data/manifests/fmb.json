@@ -1,0 +1,12 @@
+{
+  "repo": "robot-lev/fmb",
+  "revision": "c4b8e56e5c1f6453dbc98881665342cec2fe6ea6",
+  "sha256": {
+    "meta/info.json": "1e8f8cc1f7a82f81166489a87813134a4839520a365009d8253496eeb8732f46",
+    "README.md": "7505796cc1bd73a6e866a762248806ec47bc122e3e7e8d42a8c35d918970c242",
+    "meta/fmb_episodes.json": "3083098d6786027573ed95f808b0a4d89d1884fe8288bdc45b6adbc9ad4abdcf",
+    "meta/tasks.parquet": "40fa990dd226eaf4a144d55ee02eadc95f454b09e26de3f7391ba30b1a368a56",
+    "data/chunk-000/file-000.parquet": "dc60a4cc6ce9ee9b51768d03f28aa20d4af4bf685e4856561943b81ab70aa742",
+    "data/chunk-000/file-001.parquet": "7a926d89ccc14f9d7038cf032de42095977e7ad7299a78ef7b1e9d34d03237be"
+  }
+}

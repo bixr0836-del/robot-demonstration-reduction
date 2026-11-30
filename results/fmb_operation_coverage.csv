@@ -1,0 +1,15 @@
+shard,operation,windows,episodes
+000,go_to_board,341,200
+000,grasp,399,200
+000,insert,657,200
+000,move_up,6,6
+000,place_on_fixture,338,107
+000,regrasp,385,107
+000,rotate,265,32
+001,go_to_board,108,60
+001,grasp,125,60
+001,insert,214,60
+001,move_up,3,3
+001,place_on_fixture,96,30
+001,regrasp,109,30
+001,rotate,112,11

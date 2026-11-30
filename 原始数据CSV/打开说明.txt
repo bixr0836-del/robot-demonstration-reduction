@@ -1,0 +1,23 @@
+﻿原始数据查看说明
+
+直接用 Excel 打开本目录的 CSV。每行是一个原始采样帧，可按 episode_index 筛选一条轨迹，再按 frame_index 查看时间顺序。
+可先看 FMB_分片001.csv 中 episode_index 为 925 的 286 帧，对应报告图 2 附例。
+
+文件与行数
+FMB_分片000.csv    210,039 帧，924 条轨迹
+FMB_分片001.csv    208,456 帧，920 条轨迹
+RH20T_cfg1.csv        9,564 帧，28 条轨迹
+
+列名
+episode_index、frame_index、timestamp  轨迹编号、轨迹内帧号、时间戳（秒）
+px、py、pz                              末端位置
+qx、qy、qz、qw                          发布数据中的姿态四元数
+fx、fy、fz                              三轴力
+tx、ty、tz                              三轴力矩
+task_index                              发布数据中的任务或操作编号
+operation                               FMB 操作名称，按 tasks.parquet 的编号映射附加
+
+CSV 包含实验使用的四类信号、帧定位信息和任务编号，保留每份分片的全部帧。
+数值直接来自原始 Parquet，拆列后仍可恢复原始浮点值。查看版没有做选帧、插值、坐标转换或归一化。
+FMB 的 operation 由发布的任务表补充。RH20T 的 task_index 按原值展示，报告用 RH20T 验证轨迹重建。
+完整发布字段、数据来源及许可见 data/README.md。实验复现继续读取 data/raw 中的 Parquet。
